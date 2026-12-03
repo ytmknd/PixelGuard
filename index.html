@@ -56,16 +56,6 @@
       </section>
 
       <section class="control-group">
-        <h2 data-i18n="magnifier">虫眼鏡</h2>
-        <button id="magnifier-btn" type="button" disabled aria-pressed="false">虫眼鏡: オフ</button>
-        <label class="range-row" for="magnifier-zoom">
-          <span data-i18n="magnification">倍率</span>
-          <output id="magnifier-zoom-value">3x</output>
-        </label>
-        <input id="magnifier-zoom" type="range" min="2" max="8" step="1" value="3">
-      </section>
-
-      <section class="control-group">
         <h2 data-i18n="mosaic">モザイク</h2>
         <div class="segmented" role="group" aria-label="選択方法" data-i18n-aria-label="selectionMode">
           <label>
@@ -84,6 +74,16 @@
         <input id="block-size" type="range" min="4" max="48" step="1" value="14">
         <button id="apply-btn" type="button" disabled data-i18n="applyMosaic">選択範囲に適用</button>
         <button id="clear-selection-btn" type="button" disabled data-i18n="clearSelection">選択を解除</button>
+      </section>
+
+      <section class="control-group">
+        <h2 data-i18n="magnifier">虫眼鏡</h2>
+        <button id="magnifier-btn" type="button" disabled aria-pressed="false">虫眼鏡: オフ</button>
+        <label class="range-row" for="magnifier-zoom">
+          <span data-i18n="magnification">倍率</span>
+          <output id="magnifier-zoom-value">3x</output>
+        </label>
+        <input id="magnifier-zoom" type="range" min="2" max="8" step="1" value="3">
       </section>
 
       <section class="control-group">
